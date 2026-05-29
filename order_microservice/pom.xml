@@ -36,9 +36,12 @@
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
         </dependency>
+<<<<<<< HEAD
         
        
          
+=======
+>>>>>>> 445b9f1b4fa06d1caca841c92402e4130835c19a
 
         <!-- TEST -->
         <dependency>
@@ -46,6 +49,7 @@
             <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
         </dependency>
+<<<<<<< HEAD
          <dependency>
             <groupId>org.springframework.cloud</groupId>
             <artifactId>spring-cloud-starter-netflix-eureka-client</artifactId>
@@ -67,6 +71,11 @@
     </dependencyManagement>
 
     <!-- existing build -->
+=======
+
+    </dependencies>
+
+>>>>>>> 445b9f1b4fa06d1caca841c92402e4130835c19a
     <build>
         <plugins>
             <plugin>
